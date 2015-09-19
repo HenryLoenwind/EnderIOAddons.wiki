@@ -1,0 +1,1 @@
+The Cobblestone Controller is a component of the [[Cobblestone Framework]].
