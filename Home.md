@@ -1,5 +1,7 @@
-Here I'll put all the documentation once I officially release EIOA.
+EnderIOAddons is a mod that adds a couple of machines to Ender IO. I started it to have a way to publish some of my machines that don't fit quite into the main mod. Here some things may not be quite as serious, balanced or in the theme.
 
-For now, you can download a preview build: [clicky me](http://loenwind.info/eioa/EnderIOAddons-1.7.10-1.0.0.0_master_f351d2ae5f91efc7371fa864e41392c88d9808bc_beta.jar)
+At the moment EnderIOAddons is in early beta. That means it wasn't widely tested and that there are way more machines on my TODO list than are actually implemented. I also reserve the right to make changes that break your existing EnderIOAddons machines if you upgrade.
 
-The Drain and the Cobbleworks should work. Feel free to report bugs on them. Everything else is WIP (work in progress).
+You can download the latest version on Curse (TODO: link).
+
+[[The Drain]] and the [[Cobbleworks|Cobblestone Framework]] should work. Feel free to report bugs on them. Everything else is WIP (work in progress).
