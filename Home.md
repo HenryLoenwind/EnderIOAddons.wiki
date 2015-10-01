@@ -2,6 +2,6 @@ EnderIOAddons is a mod that adds a couple of machines to Ender IO. I started it 
 
 At the moment EnderIOAddons is in early beta. That means it wasn't widely tested and that there are way more machines on my TODO list than are actually implemented. I also reserve the right to make changes that break your existing EnderIOAddons machines if you upgrade.
 
-You can download the latest version on Curse (TODO: link).
+You can download the latest version on [Curse](http://minecraft.curseforge.com/projects/ender-io-addons).
 
-[[The Drain]] and the [[Cobbleworks|Cobblestone Framework]] should work. Feel free to report bugs on them. Everything else is WIP (work in progress).
+[[The Drain]], [[Cobbleworks|Cobblestone Framework]] and [[Impulse Hopper]] should work. Feel free to report bugs on them. Everything else is WIP (work in progress).
