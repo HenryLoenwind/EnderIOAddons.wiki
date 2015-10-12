@@ -4,4 +4,4 @@ At the moment EnderIOAddons is in early beta. That means it wasn't widely tested
 
 You can download the latest version on [Curse](http://minecraft.curseforge.com/projects/ender-io-addons).
 
-[[The Drain]], [[Cobbleworks|Cobblestone Framework]], [[Impulse Hopper]] and [[Niard]] should work. Feel free to report bugs on them. Everything else is WIP (work in progress).
+[[The Drain]], [[Cobbleworks|Cobblestone Framework]], [[Impulse Hopper]] (v0.2), [[Niard]] (v0.3) and [[Portal Tank]] (v0.4) should work. Feel free to report bugs on them. Everything else is WIP (work in progress).
