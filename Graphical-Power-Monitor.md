@@ -6,4 +6,4 @@ Connect it to your conduit network just like a normal power monitor. Use the up/
 
 ![](http://loenwind.info/eioa/pmonLooks.png)
 
-Sadly, the block texture is not a live preview.
+The block texture is a live preview (new in version 0.5.1). The time base is fixed to half an hour.
