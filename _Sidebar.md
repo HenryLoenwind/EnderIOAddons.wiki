@@ -1,0 +1,1 @@
+[Loot Recycler Howto Video](https://youtu.be/gkA1lvAIEw0)
