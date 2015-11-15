@@ -4,4 +4,4 @@ At the moment EnderIOAddons is in early beta. That means it wasn't widely tested
 
 You can download the latest version on [Curse](http://minecraft.curseforge.com/projects/ender-io-addons).
 
-[[The Drain]], [[Cobbleworks|Cobblestone Framework]], [[Impulse Hopper]] (v0.2), [[Niard]] (v0.3), [[Portal Tank]] (v0.4), [[Graphical Power Monitor]] (v0.5), [[Loot Recycler]] (v0.6), [[Magnetic Flag]] (v0.7), [[Magnetic Charger]] (v0.7) and [[Decoration Block]]s (v0.8) should work. Feel free to report bugs on them. Everything else is WIP (work in progress).
+[[The Drain]], [[Cobbleworks|Cobblestone Framework]], [[Impulse Hopper]] (v0.2), [[Niard]] (v0.3), [[Portal Tank]] (v0.4), [[Graphical Power Monitor]] (v0.5), [[Loot Recycler]] (v0.6), [[Magnetic Flag]] (v0.7), [[Magnetic Charger]] (v0.7), [[Decoration Block]]s (v0.8) and [[AgriCraft Farming Station]] (v0.9) should work. Feel free to report bugs on them. Everything else is WIP (work in progress).
