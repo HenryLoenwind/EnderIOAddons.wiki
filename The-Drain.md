@@ -5,3 +5,7 @@ Much like its real-world counterpart, it has to be placed low into the the liqui
 ![](http://loenwind.info/eioa/gui.png)
 
 [See it in action](http://gfycat.com/UntidyLeftBluewhale)
+
+***
+
+The Food Drain is an upgrade to the Drain. By food-grade coating it, it is able to safely process milk.
