@@ -10,4 +10,6 @@ If you find the notifications annoying, you can disable them one by one in the i
 
 ![](http://loenwind.info/eioa/afarm2.png)
 
-It won't handle anything that's not planted in AgriCraft crop sticks. For that you need to use Ender IO's normal Farming Station. This is not an upgrade, is a companion.
+It won't handle anything that's not planted in AgriCraft crop sticks. For that you need to use Ender IO's normal Farming Station. This is not an upgrade, it's a companion.
+
+In order to craft the AgriCraft Farming Station or any of the modules that are needed to use it, you will need the fruits of [[Capacitor Plants]].
