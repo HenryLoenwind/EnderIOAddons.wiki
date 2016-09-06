@@ -1,4 +1,5 @@
 * [Cobbleworks Howto Video](https://youtu.be/6HPGILBCDMU)
 * [Loot Recycler Howto Video](https://youtu.be/gkA1lvAIEw0)
 * [Portal Tank Howto Video](https://youtu.be/j3yiH4A9Gxc)
+* [Capacitor Seeds Tutorial by Wilx (Youtube)](https://www.youtube.com/watch?v=CetfujAIvKA)
 * [Image Gallery (on curse)](http://minecraft.curseforge.com/projects/ender-io-addons/images)
