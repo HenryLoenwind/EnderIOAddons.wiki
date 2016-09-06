@@ -2,7 +2,7 @@ The **AgriCraft Farming Station** (new in version 0.9) allows you to automate th
 
 ![](http://loenwind.info/eioa/afarm1.png)
 
-On its own it provides very basic functionality. But have a look at the available upgrade modules.
+On its own it provides very basic functionality. But have a look at the available upgrade modules. (Descriptions for all of the modules are on their NEI page.)
 
 ![](http://loenwind.info/eioa/afarmgui.png)
 
